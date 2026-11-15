@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#eef4ff"/>
+<rect x="0" y="400" width="800" height="100" fill="#c9e7c4"/>
+<g stroke-linecap="round" stroke-width="14" fill="none">
+<g stroke="#f2a7bb"><circle cx="160" cy="170" r="32" fill="#ffd9c2" stroke="none"/><line x1="160" y1="205" x2="160" y2="300"/><line x1="160" y1="230" x2="115" y2="265"/><line x1="160" y1="230" x2="205" y2="200"/><line x1="160" y1="300" x2="130" y2="390"/><line x1="160" y1="300" x2="200" y2="350"/><line x1="200" y1="350" x2="230" y2="345"/></g>
+<g stroke="#9fb9e8"><circle cx="330" cy="170" r="32" fill="#d9a57f" stroke="none"/><line x1="330" y1="205" x2="330" y2="300"/><line x1="330" y1="230" x2="285" y2="265"/><line x1="330" y1="230" x2="375" y2="200"/><line x1="330" y1="300" x2="300" y2="390"/><line x1="330" y1="300" x2="370" y2="350"/><line x1="370" y1="350" x2="400" y2="345"/></g>
+<g stroke="#a3d9c9"><circle cx="500" cy="170" r="32" fill="#ffd9c2" stroke="none"/><line x1="500" y1="205" x2="500" y2="300"/><line x1="500" y1="230" x2="455" y2="265"/><line x1="500" y1="230" x2="545" y2="200"/><line x1="500" y1="300" x2="470" y2="390"/><line x1="500" y1="300" x2="540" y2="350"/><line x1="540" y1="350" x2="570" y2="345"/></g>
+<g stroke="#ffd27a"><circle cx="670" cy="170" r="32" fill="#f1c7a5" stroke="none"/><line x1="670" y1="205" x2="670" y2="300"/><line x1="670" y1="230" x2="625" y2="265"/><line x1="670" y1="230" x2="715" y2="200"/><line x1="670" y1="300" x2="640" y2="390"/><line x1="670" y1="300" x2="710" y2="350"/><line x1="710" y1="350" x2="740" y2="345"/></g>
+</g>
+<g fill="#7c5cd6"><circle cx="80" cy="70" r="12"/><rect x="90" y="20" width="5" height="52"/><circle cx="740" cy="80" r="12"/><rect x="750" y="30" width="5" height="52"/></g>
+<path d="M400 40 l12 25 l27 4 l-20 19 l5 27 l-24 -13 l-24 13 l5 -27 l-20 -19 l27 -4 z" fill="#ffe08a"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff6e8"/>
+<rect x="90" y="60" width="620" height="240" rx="18" fill="#7fb3a0"/>
+<rect x="105" y="75" width="590" height="210" rx="12" fill="#8fc4b0"/>
+<text x="230" y="200" font-family="Arial, sans-serif" font-size="80" fill="#ffffff">א ב ג</text>
+<text x="500" y="200" font-family="Arial, sans-serif" font-size="70" fill="#ffffff">1+2=3</text>
+<g><circle cx="200" cy="390" r="45" fill="#ffd9c2"/><path d="M155 375 q45 -70 90 0" fill="#6b5a4e"/><rect x="150" y="430" width="100" height="70" rx="30" fill="#f2a7bb"/></g>
+<g><circle cx="400" cy="390" r="45" fill="#f1c7a5"/><path d="M355 385 q45 -80 90 0 v40 h-15 v-35 q-30 -30 -60 0 v35 h-15 z" fill="#3e3a5c"/><rect x="350" y="430" width="100" height="70" rx="30" fill="#b7c8f5"/></g>
+<g><circle cx="600" cy="390" r="45" fill="#ffd9c2"/><path d="M555 375 q45 -70 90 0" fill="#c48b4e"/><rect x="550" y="430" width="100" height="70" rx="30" fill="#ffe08a"/></g>
+<rect x="250" y="455" width="60" height="40" rx="4" fill="#ffffff" stroke="#e0b97c" stroke-width="4"/>
+<rect x="490" y="455" width="60" height="40" rx="4" fill="#ffffff" stroke="#e0b97c" stroke-width="4"/>
+</svg>

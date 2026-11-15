@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fffbe6"/>
+<ellipse cx="170" cy="330" rx="110" ry="80" fill="#ffe66d" stroke="#f2c94c" stroke-width="8"/>
+<ellipse cx="170" cy="330" rx="80" ry="55" fill="#fff3a6"/>
+<g stroke="#f2c94c" stroke-width="5"><line x1="170" y1="275" x2="170" y2="385"/><line x1="92" y1="330" x2="248" y2="330"/><line x1="115" y1="290" x2="225" y2="370"/><line x1="225" y1="290" x2="115" y2="370"/></g>
+<rect x="330" y="90" width="200" height="270" rx="10" fill="#ffffff" stroke="#e8dcc0" stroke-width="6" transform="rotate(-5 430 225)"/>
+<text x="360" y="230" font-family="Arial, sans-serif" font-size="56" fill="#e8dcc0" transform="rotate(-5 430 225)">שלום</text>
+<rect x="560" y="110" width="200" height="270" rx="10" fill="#ffffff" stroke="#e8dcc0" stroke-width="6" transform="rotate(4 660 245)"/>
+<text x="592" y="255" font-family="Arial, sans-serif" font-size="56" fill="#9a6a3a" transform="rotate(4 660 245)">שלום</text>
+<path d="M650 60 q20 -20 40 0 q20 20 40 0" stroke="#f2a7bb" stroke-width="6" fill="none"/>
+<path d="M500 410 h60" stroke="#c9b8ef" stroke-width="10" stroke-linecap="round"/><path d="M550 390 l22 20 l-22 20" stroke="#c9b8ef" stroke-width="10" fill="none" stroke-linecap="round"/>
+</svg>
