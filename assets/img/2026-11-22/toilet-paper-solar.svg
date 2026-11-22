@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#1f2a4d"/>
+<g fill="#ffffff" opacity=".7"><circle cx="60" cy="60" r="2"/><circle cx="200" cy="40" r="2"/><circle cx="380" cy="80" r="2"/><circle cx="520" cy="30" r="2"/><circle cx="690" cy="70" r="2"/><circle cx="740" cy="160" r="2"/><circle cx="110" cy="440" r="2"/><circle cx="650" cy="450" r="2"/></g>
+<rect x="20" y="230" width="760" height="70" fill="#fbf7ee"/>
+<g stroke="#d8cfbf" stroke-width="2"><path d="M80 230 v70 M140 230 v70 M200 230 v70 M260 230 v70 M320 230 v70 M380 230 v70 M440 230 v70 M500 230 v70 M560 230 v70 M620 230 v70 M680 230 v70 M740 230 v70"/></g>
+<circle cx="45" cy="265" r="22" fill="#ffd84d"/>
+<circle cx="70" cy="265" r="4" fill="#b0a8a0"/><circle cx="76" cy="265" r="5" fill="#f5c26b"/><circle cx="80" cy="265" r="6" fill="#6cc0d8"/><circle cx="110" cy="265" r="5" fill="#e07a5f"/>
+<circle cx="200" cy="265" r="12" fill="#e9b87a"/><circle cx="290" cy="265" r="10" fill="#f2d49b"/>
+<circle cx="440" cy="265" r="8" fill="#9fe0e6"/><circle cx="680" cy="265" r="8" fill="#6c8fe0"/>
+<g transform="translate(745 150)"><rect x="-12" y="-8" width="24" height="16" fill="#cfcfcf"/><circle cx="0" cy="-22" r="16" fill="#ffffff"/><path d="M12 0 l40 30" stroke="#cfcfcf" stroke-width="3"/></g>
+<path d="M745 185 q0 20 0 40" stroke="#ffd84d" stroke-width="3" stroke-dasharray="5 5"/>
+<text x="400" y="380" font-family="Arial" font-size="26" fill="#ffffff" text-anchor="middle">כל ריבוע = המרחק מהשמש לכדור הארץ</text>
+<text x="600" y="140" font-family="Arial" font-size="22" fill="#ffd84d" text-anchor="middle">וויאג׳ר: עוד הרבה ריבועים ←</text>
+</svg>

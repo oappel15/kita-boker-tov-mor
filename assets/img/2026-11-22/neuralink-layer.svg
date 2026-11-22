@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f1eefb"/>
+<path d="M170 330 q-60 -20 -50 -100 q10 -90 110 -110 q60 -60 150 -30 q90 -30 150 30 q100 20 100 120 q10 80 -60 100 z" fill="#ffd6e0" stroke="#e7a3b8" stroke-width="6"/>
+<path d="M230 200 q40 30 80 0 q40 -30 80 0 q40 30 80 0 q40 -30 80 0" stroke="#e7a3b8" stroke-width="6" fill="none"/>
+<path d="M200 270 q50 30 100 0 q50 -30 100 0 q50 30 100 0 q40 -25 80 0" stroke="#e7a3b8" stroke-width="6" fill="none"/>
+<rect x="300" y="105" width="200" height="34" rx="17" fill="#c9f0dc" stroke="#6cc79a" stroke-width="4"/>
+<g fill="#ffe680" stroke="#e0b800" stroke-width="2"><circle cx="330" cy="122" r="9"/><circle cx="370" cy="122" r="9"/><circle cx="410" cy="122" r="9"/><circle cx="450" cy="122" r="9"/><circle cx="480" cy="122" r="7"/></g>
+<g stroke="#6cc79a" stroke-width="3" fill="none"><path d="M330 140 q-5 30 5 55"/><path d="M370 140 q8 30 -2 60"/><path d="M410 140 q-6 35 4 62"/><path d="M450 140 q6 28 -4 52"/></g>
+<rect x="355" y="20" width="90" height="50" rx="10" fill="#9fb9e8"/><circle cx="400" cy="45" r="16" fill="#ffffff"/><circle cx="400" cy="45" r="8" fill="#5b6fa8"/>
+<path d="M385 72 l-20 28 M415 72 l20 28" stroke="#ffd84d" stroke-width="5" stroke-dasharray="6 6"/>
+<text x="400" y="420" font-family="Arial" font-size="30" fill="#7c5cd6" text-anchor="middle">שכבה אפס</text>
+</svg>

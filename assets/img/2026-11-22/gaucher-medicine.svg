@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#eef7f4"/>
+<path d="M460 360 q-80 -10 -80 -110 q0 -110 110 -130 q70 -50 150 0 q90 20 80 130 q-10 100 -90 110 z" fill="#ffd9e3" stroke="#e8a5ba" stroke-width="6"/>
+<path d="M440 230 q30 25 60 0 q30 -25 60 0 q30 25 60 0" stroke="#e8a5ba" stroke-width="6" fill="none"/>
+<path d="M430 290 q40 25 80 0 q40 -25 80 0 q30 20 60 0" stroke="#e8a5ba" stroke-width="6" fill="none"/>
+<path d="M400 120 q-30 130 0 260" stroke="#9fd3c7" stroke-width="12" fill="none" stroke-dasharray="20 12"/>
+<g transform="rotate(-30 200 260)"><rect x="110" y="225" width="180" height="70" rx="35" fill="#ffffff" stroke="#8fb6e8" stroke-width="6"/><path d="M200 225 h55 a35 35 0 0 1 0 70 h-55 z" fill="#b9d3f5"/></g>
+<path d="M300 230 q50 -20 100 10" stroke="#7c5cd6" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M392 228 l18 14 l-22 6 z" fill="#7c5cd6"/>
+<g fill="#f5c26b"><circle cx="520" cy="185" r="8"/><circle cx="600" cy="200" r="6"/><circle cx="560" cy="320" r="7"/></g>
+<text x="400" y="455" font-family="Arial" font-size="28" fill="#4f8a7a" text-anchor="middle">תרופה שעוברת את מחסום המוח</text>
+</svg>
