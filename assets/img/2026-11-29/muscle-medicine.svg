@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff4f6"/>
+<rect x="0" y="400" width="800" height="100" fill="#ffdde5"/>
+<path d="M0 420 H800" stroke="#e8a9bb" stroke-width="6" stroke-dasharray="30 20"/>
+<g stroke="#a63a5a" stroke-width="14" stroke-linecap="round" fill="none">
+<circle cx="250" cy="150" r="38" fill="#ffd8b8" stroke-width="8"/>
+<path d="M250 190 L250 290"/><path d="M250 215 L200 260"/><path d="M250 215 L305 245"/>
+<path d="M250 290 L205 390"/><path d="M250 290 L300 380 L330 395"/>
+</g>
+<g fill="none" stroke="#21795a" stroke-width="6" stroke-linecap="round"><path d="M120 200 h50"/><path d="M100 250 h60"/><path d="M120 300 h45"/></g>
+<rect x="520" y="200" width="150" height="190" rx="24" fill="#ffffff" stroke="#a63a5a" stroke-width="7"/>
+<rect x="545" y="160" width="100" height="45" rx="10" fill="#f7c6d3" stroke="#a63a5a" stroke-width="7"/>
+<rect x="545" y="250" width="100" height="90" rx="10" fill="#d3f3e6"/>
+<path d="M595 270 v50 M570 295 h50" stroke="#21795a" stroke-width="12" stroke-linecap="round"/>
+<g fill="#7fb8e6"><path d="M720 250 q15 25 0 35 q-15 -10 0 -35z"/><path d="M745 300 q12 20 0 28 q-12 -8 0 -28z"/></g>
+</svg>
