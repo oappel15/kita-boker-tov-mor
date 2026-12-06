@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff7e8"/>
+<circle cx="700" cy="90" r="50" fill="#ffe7b8"/><circle cx="90" cy="420" r="60" fill="#ffe7b8"/>
+<g transform="translate(150 240)">
+<rect x="-70" y="-60" width="140" height="160" rx="26" fill="#cfe8ff" stroke="#3a6ea6" stroke-width="6"/>
+<path d="M-35 -60 v-25 a35 35 0 0 1 70 0 v25" fill="none" stroke="#3a6ea6" stroke-width="6"/>
+<rect x="-45" y="10" width="90" height="50" rx="10" fill="#ffffff" stroke="#3a6ea6" stroke-width="5"/>
+<circle r="105" cy="20" fill="none" stroke="#e0607e" stroke-width="10"/>
+<path d="M-75 95 L75 -55" stroke="#e0607e" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g transform="translate(340 150)"><rect width="150" height="110" rx="10" fill="#ffffff" stroke="#8a5bb5" stroke-width="5"/><circle cx="45" cy="45" r="18" fill="#ffb3c7"/><path d="M15 95 l40 -35 l30 25 l20 -15 l35 25" fill="none" stroke="#6fbf8f" stroke-width="6"/></g>
+<g transform="translate(560 160)"><circle r="42" fill="#ffd34d" stroke="#c99a00" stroke-width="5"/><path d="M-30 -10 h60 M-25 15 h50" stroke="#c99a00" stroke-width="4"/></g>
+<g transform="translate(400 380)" fill="#8a5bb5"><ellipse cx="0" cy="40" rx="22" ry="16"/><rect x="18" y="-50" width="7" height="92"/><path d="M25 -50 q40 10 30 45 q-5 -25 -30 -25 z"/></g>
+<g transform="translate(600 350)"><path d="M0 0 l40 -70 l40 70 z" fill="#9fd8b4" stroke="#3f8f62" stroke-width="5"/><circle cx="40" cy="30" r="22" fill="#ffb3c7" stroke="#c45a7a" stroke-width="5"/></g>
+</svg>

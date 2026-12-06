@@ -1,0 +1,568 @@
+{
+ "date": "2026-12-06",
+ "number": 10,
+ "title": "מהדורה 10: גורילות עובדות בצוות, חללית בדרך לצדק ושיא על הקרח",
+ "intro": "בוקר טוב לכולם ולכולן! במהדורה העשירית: שתי גורילות בספארי ברמת גן בונות ״סולם חי״, החללית אירופה קליפר חלפה ליד כדור הארץ בדרך לצדק, וחללית סטארשיפ הדליקה מנועים לקראת טיסה 16. וגם: נוירולינק מודיעה שהשתלה ראשונה של שבב לראייה מתקרבת, רובוט שעזר להשתיל ריאות בנער, יום בלי תיק בבתי ספר בהודו, שיא עולם בהחלקה מהירה, שיא של חשמל מהשמש ומהרוח באוסטרליה, כמעט 14,000 נגנים ונגניות שצעדו יחד בוונצואלה, וחגיגת אורות בקייפטאון. ובסוף: שני ניסויים לבית ולכיתה. קריאה נעימה!",
+ "items": [
+  {
+   "id": "spacex-ship43-static-fire",
+   "topic": "space",
+   "date": "2026-12-05",
+   "title": "ספייס אקס: החללית של טיסה 16 הדליקה את המנועים שלה על הקרקע",
+   "body": [
+    "לפני שחללית סטארשיפ טסה, היא עוברת ״ניסוי קשור״: החללית מחוברת היטב לעמדת ניסוי, והמנועים נדלקים בלי שהיא זזה ממקומה. כך המהנדסים והמהנדסות בודקים שהכול עובד כמו שצריך.",
+    "בלילה שבין 4 ל־5 בדצמבר הדליקה חללית מספר 43 מנוע אחד. זה היה תרגול של ההדלקה שמורידה את החללית ממסלולה בחלל בדרך חזרה לכדור הארץ. למחרת, 5 בדצמבר, היא הדליקה את כל שישת המנועים שלה בבת אחת. בשידור החי נראה שהניסוי עבר בלי תקלות.",
+    "החללית הזאת מיועדת לטיסה 16 של סטארשיפ. ספייס אקס עוד לא הודיעה על תאריך: קודם צריך לבדוק גם את המאיץ הענק, וגם לקבל אישור מרשות התעופה האמריקאית. לפי מסמך תכנון של בקרת תעופה, הטיסה תהיה לא לפני 16 בדצמבר."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/starship-static.jpg",
+    "alt": "צילום לילה מרחוק: אש בהירה ועשן בבסיס של רקטה גבוהה בעמדת ניסוי, ולפניה עצים ואורות",
+    "caption": "ניסוי קשור של חללית סטארשיפ קודמת, ב־2021 – תמונת המחשה",
+    "credit": "Mars Embassy US",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SN20_Static_Fire_test_on_10-21-2021_at_19-16-00_From_SPI_by_Mars_Embassy.jpg"
+   },
+   "video": null,
+   "think": "למה לדעתכם ולדעתכן כדאי לבדוק מנועים על הקרקע לפני שטסים? מה אתם ואתן בודקים לפני שיוצאים לטיול?",
+   "sources": [
+    {
+     "name": "SpaceX France",
+     "title": "Starship 16 : le Ship 43 allume ses six moteurs Raptor à Massey’s",
+     "url": "https://www.spacexfrance.com/ship-43-static-fire-six-moteurs-starship-16/",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "SpaceWireDaily (לפי NASASpaceflight)",
+     "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+     "url": "https://spacewiredaily.com/article/2026-12-05-ship-43-set-for-static-fire-as-booster-2/",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "TeslaNorth",
+     "title": "Starship Flight 16 Has a Tentative December 16 Target",
+     "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
+     "date": "2026-12-03"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "סטארשיפ",
+     "url": "https://he.wikipedia.org/wiki/סטארשיפ"
+    }
+   ]
+  },
+  {
+   "id": "europa-clipper-earth-flyby",
+   "topic": "space",
+   "date": "2026-12-03",
+   "title": "החללית אירופה קליפר חלפה ליד כדור הארץ וקיבלה תנופה בדרך לצדק",
+   "body": [
+    "החללית אירופה קליפר של נאסא נמצאת בדרך לאירופה, ירח קפוא של כוכב הלכת צדק. מתחת לקרח של אירופה יש אוקיינוס, והחללית תבדוק אם יש בו את המרכיבים שדרושים לחיים.",
+    "ב־3 בדצמבר חלפה החללית מעל כדור הארץ, בגובה של 3,228 קילומטרים בלבד. במונחים של חלל זה ממש קרוב! המעבר הזה נקרא ״סיוע כבידתי״: החללית מנצלת את כוח המשיכה של כדור הארץ כדי לקבל תנופה להמשך המסע.",
+    "נאסא מסרה שהחללית במצב טוב ופועלת כרגיל. המדענים והמדעניות ניצלו את ההזדמנות כדי לכייל, כלומר לבדוק ולכוון, את מכשירי המדע שלה. אירופה קליפר אמורה להגיע לאירופה ב־2030, בסוף מסע של כ־2.9 מיליארד קילומטרים."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/europa-clipper.jpg",
+    "alt": "איור של חללית עם שני לוחות סולאריים ארוכים, מונחת מעל מגרש כדורסל כדי להראות כמה היא גדולה",
+    "caption": "איור של נאסא: החללית אירופה קליפר גדולה יותר ממגרש כדורסל – תמונת המחשה",
+    "credit": "NASA",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Europa_Clipper_spacecraft_stretches_out_larger_than_a_basketball_court_PIA26433.jpg"
+   },
+   "video": null,
+   "think": "אילו שאלות הייתם שואלים ושואלות את האוקיינוס שמתחת לקרח של אירופה, אם הוא היה יכול לענות?",
+   "sources": [
+    {
+     "name": "NASA Science",
+     "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
+     "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "NASA Science",
+     "title": "Europa",
+     "url": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+     "date": ""
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "אירופה קליפר",
+     "url": "https://he.wikipedia.org/wiki/אירופה_קליפר"
+    },
+    {
+     "name": "ויקיפדיה",
+     "title": "אירופה (ירח)",
+     "url": "https://he.wikipedia.org/wiki/אירופה_(ירח)"
+    }
+   ]
+  },
+  {
+   "id": "neuralink-blindsight-soon",
+   "topic": "medicine",
+   "date": "2026-12-03",
+   "title": "נוירולינק: ״בקרוב״ השתלה ראשונה של שבב שנועד לעזור לעיוורים ולעיוורות לראות",
+   "body": [
+    "ב־3 בדצמבר כתב אילון מאסק, ממייסדי נוירולינק, ברשת X שההשתלה הראשונה של ״בליינדסייט״ תגיע בקרוב. בליינדסייט הוא שבב מוח שהחברה מפתחת לאנשים ולנשים שאיבדו את הראייה.",
+    "איך זה אמור לעבוד? מצלמה קטנה מצלמת את מה שנמצא מסביב, ושולחת את המידע בלי חוטים לשבב שמושתל במוח, באזור שאחראי על הראייה. כך המידע עוקף את העיניים ואת עצב הראייה, אם הם נפגעו.",
+    "חשוב לדעת: לא נמסר תאריך, והשבב עוד לא נוסה בבני אדם. מאסק אמר בעבר שבהתחלה התמונה תהיה פשוטה מאוד, צורות וקווים בסיסיים. ב־2024 קיבל הפרויקט מרשות התרופות האמריקאית מעמד מיוחד שמאיץ את הפיתוח, אבל זה עדיין לא אישור לטיפול."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/blindsight-camera.svg",
+    "alt": "איור: מצלמה כחולה שולחת גלים אל מוח ורוד, ובחלק האחורי של המוח נקודות צהובות מאירות",
+    "caption": "איור מקורי: מצלמה שולחת מידע אל אזור הראייה במוח – תמונת המחשה",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "איך לדעתכם ולדעתכן אפשר לעזור היום לעיוורים ולעיוורות להתמצא בעולם? חשבו על כלים, טכנולוגיות ועזרה מאנשים.",
+   "sources": [
+    {
+     "name": "MARCA",
+     "title": "Elon Musk, on the implant that seeks to restore vision: “It will arrive soon”",
+     "url": "https://www.marca.com/en/technology/2026/12/03/elon-musk-on-the-implant-that-seeks-to-restore-vision-it-will-arrive-soon.html",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Yahoo Tech",
+     "title": "Neuralink’s Blindsight Implant Is “Coming Soon,” but Early Vision Will Be Primitive",
+     "url": "https://tech.yahoo.com/science/articles/neuralink-blindsight-implant-coming-soon-192948903.html",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "Neuralink",
+     "title": "Visual Prosthesis",
+     "url": "https://neuralink.com/trials/visual-prosthesis/",
+     "date": ""
+    },
+    {
+     "name": "WIRED",
+     "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+     "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+     "date": "2026-12-01"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "Neuralink",
+     "url": "https://he.wikipedia.org/wiki/Neuralink"
+    },
+    {
+     "name": "ויקיפדיה",
+     "title": "ראייה",
+     "url": "https://he.wikipedia.org/wiki/ראייה"
+    }
+   ]
+  },
+  {
+   "id": "gorilla-living-ladder",
+   "topic": "science",
+   "date": "2026-12-03",
+   "title": "״סולם חי״: שתי גורילות בספארי ברמת גן עובדות יחד כדי להגיע לענפים גבוהים",
+   "body": [
+    "חוקרים מאוניברסיטת תל אביב תיעדו בספארי ברמת גן שתי גורילות, האחיות למחצה אמליה ולישה, שמצאו דרך חכמה להגיע לאוכל. לישה עומדת על ארבע על סלע, ואמליה מטפסת על הגב שלה, נעמדת ותולשת ענף גבוה.",
+    "בתיעוד המפורט ביותר, מספטמבר 2024, אמליה הגיעה כך לענף בגובה של כ־4.5 מטרים. גדר חשמלית סביב גזע העץ מנעה מהן לטפס עליו ישירות. אף אחד לא אימן אותן לעשות את זה, והתרגיל המשותף תועד שלוש פעמים, בשנים שונות.",
+    "המעניין: השתיים לא חברות קרובות במיוחד, ולא תמיד חלקו את האוכל. ובכל זאת, לישה ניגשה בעצמה ועמדה במקום הנכון. לדברי החוקרים, זה עוזר להבין איך שיתוף פעולה עזר גם לבני האדם הראשונים לשרוד."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/gorillas.jpg",
+    "alt": "פנים של גורילה שחורה בתקריב, אוכלת עלים ירוקים",
+    "caption": "גורילת שפלה מערבית בגן חיות אחר – תמונת המחשה",
+    "credit": "Jackhynes",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Western_lowland_gorilla_(Gorilla_gorilla_gorilla)_closeup_eating.jpg"
+   },
+   "video": {
+    "url": "https://www.youtube.com/watch?v=s814RFZE0L8",
+    "title": "Two Gorillas Form a “Living Ladder”",
+    "channel": "SciTech Daily",
+    "lang": "",
+    "duration": "0:46"
+   },
+   "think": "ספרו על פעם שבה עבדתם או עבדתן בצוות כדי לפתור בעיה שאי אפשר לפתור לבד. מי עשה מה?",
+   "sources": [
+    {
+     "name": "ScienceDaily (אוניברסיטת תל אביב)",
+     "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+     "date": "2026-12-03"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "גורילה מערבית",
+     "url": "https://he.wikipedia.org/wiki/גורילה_מערבית"
+    }
+   ]
+  },
+  {
+   "id": "robotic-lung-transplant-teen",
+   "topic": "medicine",
+   "date": "2026-12-02",
+   "title": "חידוש ברפואה: לראשונה בעולם, רובוט עזר להשתיל שתי ריאות חדשות בנער",
+   "body": [
+    "ג׳יידן אמאיה מניו יורק חלה כשהיה ילד. בעקבות המחלה והטיפולים נפגעו הריאות שלו, הוא התקשה לנשום ונזקק לחמצן.",
+    "כשהיה בן 17 הוא קיבל שתי ריאות חדשות מתורם. את הניתוח בבית החולים לילדים של NYU Langone הובילה המנתחת ד״ר סטפני צ׳אנג, בעזרת רובוט ניתוחים. בית החולים הודיע ב־2 בדצמבר שזו הפעם הראשונה בעולם שהשתלה כזאת נעשית בעזרת רובוט אצל מטופל בגיל הילדות.",
+    "במקום חתך גדול בחזה, הרובוט עובד דרך כמה חתכים קטנים בין הצלעות, עם מצלמה תלת־ממדית. כך יש סיכוי לפחות כאבים ולהחלמה קלה יותר. היום ג׳יידן בן 18, לומד בקולג׳ ומשחק כדורסל עם חברים. ״עשיתי היסטוריה בלי לנסות לעשות היסטוריה,״ אמר."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/surgical-robot.jpg",
+    "alt": "צוות רפואי בחלוקים ירוקים וכובעים ליד רובוט ניתוחים לבן עם זרועות",
+    "caption": "צוות ליד רובוט ניתוחים בבית חולים אחר – תמונת המחשה",
+    "credit": "Marcy Sanchez",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:WBAMC_first_in_DoD_to_use_robot_for_surgery_160426-A-EK666-511.jpg"
+   },
+   "video": null,
+   "think": "למה לדעתכם ולדעתכן חשוב שרופאים ורופאות ימציאו דרכים לנתח עם חתכים קטנים יותר? ומה עוזר לחולים ולחולות להחלים?",
+   "sources": [
+    {
+     "name": "NYU Langone Health",
+     "title": "World’s First Robotic-Assisted Pediatric Double Lung Transplant Performed at NYU Langone Health",
+     "url": "https://nyulangone.org/news/worlds-first-robotic-assisted-pediatric-double-lung-transplant-performed-nyu-langone-health-helps-long-island-teen-reclaim-his-independence",
+     "date": "2026-12-02"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "השתלת ריאה",
+     "url": "https://he.wikipedia.org/wiki/השתלת_ריאה"
+    },
+    {
+     "name": "ויקיפדיה",
+     "title": "ניתוח רובוטי",
+     "url": "https://he.wikipedia.org/wiki/ניתוח_רובוטי"
+    }
+   ]
+  },
+  {
+   "id": "tamil-nadu-no-bag-day",
+   "topic": "education",
+   "date": "2026-12-01",
+   "title": "הודו: יום בלי תיק! בבתי הספר בטמיל נאדו כל תלמיד ותלמידה הציגו כישרון",
+   "body": [
+    "דמיינו יום לימודים בלי תיק, בלי מבחנים ובלי שיעורים רגילים. ב־1 בדצמבר זה קרה בטמיל נאדו, מדינה בדרום הודו: תלמידים ותלמידות ב־6,729 בתי ספר הקדישו את כל היום לציור, ליצירה, לשירה, לריקוד ולספורט.",
+    "הסיסמה של התוכנית: ״כישרון אחד לכל תלמיד ותלמידה, במה אחת לכל כישרון״. אין פרסים ואין תחרות על המקום הראשון. המטרה היא שכל אחד ואחת יגלו במה הם טובים, וילמדו להעריך גם את הכישרונות של החברים והחברות.",
+    "התלמידים והתלמידות מתכננים בעצמם את הפעילויות, והמורים והמורות מלווים ועוזרים. גם ההורים מוזמנים לבוא ולעודד. ימים כאלה יתקיימו עוד פעמיים השנה: ב־12 בינואר וב־2 בפברואר."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/no-bag-day.svg",
+    "alt": "איור: ילקוט כחול עם סימן איסור אדום, ולידו ציור, תו מוזיקה, כדור ויצירה",
+    "caption": "איור מקורי: יום בלי תיק, עם ציור, מוזיקה וספורט – תמונת המחשה",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "איזה כישרון הייתם מציגים או מציגות ביום בלי תיק? ואיזה כישרון של חבר או חברה הייתם רוצים ורוצות לראות?",
+   "sources": [
+    {
+     "name": "The Times of India",
+     "title": "TN rolls out no-bag days to nurture young talent",
+     "url": "https://timesofindia.indiatimes.com/city/chennai/tn-rolls-out-no-bag-days-to-nurture-young-talent/articleshow/136345335.cms",
+     "date": "2026-12-02"
+    },
+    {
+     "name": "DT Next",
+     "title": "‘Magizhvodu Munneru’ initiative to focus on schoolkids’ creativity, talent",
+     "url": "https://www.dtnext.in/news/tamilnadu/magizhvodu-munneru-initiative-to-focus-on-schoolkids-creativity-talent",
+     "date": "2026-12-02"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "טמיל נאדו",
+     "url": "https://he.wikipedia.org/wiki/טמיל_נאדו"
+    }
+   ]
+  },
+  {
+   "id": "jilek-10000m-world-record",
+   "topic": "sports",
+   "date": "2026-12-05",
+   "title": "שיא עולם בהחלקה מהירה: 10 קילומטרים על הקרח ב־12 דקות ו־23 שניות",
+   "body": [
+    "מטודיי ילק מצ׳כיה, בן 20 ואלוף אולימפי, קבע ב־5 בדצמבר שיא עולם חדש במקצה הארוך ביותר בהחלקה מהירה: 10,000 מטרים, שהם 25 הקפות במסלול הקרח.",
+    "הוא סיים בזמן של 12:23.47 דקות, והוריד יותר משתי שניות מהשיא הקודם של דוידה ג׳וטו מאיטליה. המרוץ התקיים בהולנד, בתחרות גביע העולם. ג׳וטו סיים שלישי, ואמר אחר כך: ״העידן של מטודיי הגיע״. לפני שעלה בעצמו לקרח, הוא אפילו נתן לילק ״כיף״.",
+    "ילק החליק בקצב קבוע של כ־29 שניות להקפה, ואת ההקפה האחרונה עשה מהר במיוחד. הוא סיפר שלא חשב על הזמנים, אלא רק רצה לנצח, ושהשיא הוא בשבילו ״בונוס״."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/thialf-skating.jpg",
+    "alt": "מחליק בחליפה אדומה וכחולה רוכן קדימה ומחליק בעיקול של מסלול קרח",
+    "caption": "מקצה ארוך באותו אצטדיון בהולנד, לפני כמה שנים – תמונת המחשה",
+    "credit": "Bloemmie29",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Verheijen_5k_Heerenveen.jpg"
+   },
+   "video": null,
+   "think": "מה עוזר לדעתכם ולדעתכן לשמור על קצב קבוע לאורך זמן, בספורט, בקריאה או בלימודים?",
+   "sources": [
+    {
+     "name": "SpeedSkatingNews",
+     "title": "Ghiotto hails Jílek’s new era after 12:23.47 world record at Thialf",
+     "url": "https://speedskatingnews.nl/2026/12/05/metodej-jilek-breaks-10000m-world-record-with-1223-47-at-thialf/",
+     "date": "2026-12-05"
+    },
+    {
+     "name": "Xinhua",
+     "title": "Czech skater Jilek breaks world record in men's 10,000m at ISU World Cup in Heerenveen",
+     "url": "https://english.news.cn/20261206/2b22c3b169214bbda9a66a20045ae0c3/c.html",
+     "date": "2026-12-06"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "החלקה מהירה",
+     "url": "https://he.wikipedia.org/wiki/החלקה_מהירה"
+    }
+   ]
+  },
+  {
+   "id": "australia-renewables-record",
+   "topic": "economy",
+   "date": "2026-12-03",
+   "title": "אוסטרליה: ביום חם במיוחד, השמש והרוח שברו שיא של ייצור חשמל",
+   "body": [
+    "ב־3 בדצמבר היה גל חום במזרח אוסטרליה, והביקוש לחשמל הגיע לשיא חדש. החדשות הטובות: גם השמש והרוח שברו שיא.",
+    "בשעה 13:30 ייצרו חוות סולאריות, טורבינות רוח ולוחות סולאריים על גגות 30.28 גיגה־ואט ביחד, יותר ב־13.1% מהשיא הקודם, שנקבע בינואר. במדינת ניו סאות׳ ויילס סיפקו באותו בוקר האנרגיות המתחדשות 75.3% מהחשמל.",
+    "ומה עם הכסף? כשיש הרבה חשמל מהשמש, יורד המחיר שבו חברות החשמל קונות ומוכרות חשמל. ב־4 בדצמבר בצהריים המחיר בחלק מהמדינות באוסטרליה אפילו ירד מתחת לאפס. גם סוללות עזרו: הן נטענות ביום, כשיש הרבה שמש, ומחזירות חשמל בערב."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/solar-farm.jpg",
+    "alt": "שורות של לוחות סולאריים על גבעה ירוקה, ומעליהן שמיים מעוננים",
+    "caption": "חווה סולארית באוסטרליה – תמונת המחשה",
+    "credit": "Grahamec",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Majura_solar_farm.jpg"
+   },
+   "video": null,
+   "think": "מה אפשר לעשות בבית כדי להשתמש בחשמל דווקא בשעות שבהן השמש מייצרת הרבה ממנו? חשבו יחד על רעיונות.",
+   "sources": [
+    {
+     "name": "RenewEconomy",
+     "title": "Record renewables output and batteries protect grid as heatwave sparks highest ever demand levels",
+     "url": "https://reneweconomy.com.au/record-renewables-output-and-batteries-protect-grid-as-heatwave-sparks-highest-ever-demand-levels/",
+     "date": "2026-12-04"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "אנרגיה סולארית",
+     "url": "https://he.wikipedia.org/wiki/אנרגיה_סולארית"
+    }
+   ]
+  },
+  {
+   "id": "venezuela-largest-marching-band",
+   "topic": "music",
+   "date": "2026-11-29",
+   "title": "13,919 נגנים ונגניות צעדו יחד בוונצואלה: שיא עולם לתזמורת הצועדת הגדולה ביותר",
+   "body": [
+    "ב־29 בנובמבר התמלאו הרחובות של קראקס, בירת ונצואלה, במוזיקה: 13,919 משתתפים ומשתתפות מיותר מ־310 תזמורות מכל המדינה צעדו יחד וניגנו בכלי נשיפה ובתופים. לצידם רקדו רקדניות ורקדנים, ואחרים ואחרות סובבו דגלים ומקלות.",
+    "הצעירים והצעירות ביותר היו בני ובנות 9, והמבוגרים והמבוגרות ביותר היו מעל גיל 69. רוב המשתתפים והמשתתפות היו בני ובנות נוער מתזמורות נוער. מסכים גדולים לאורך הדרך הראו את מי שניצחו על התזמורת, כדי שכולם ישמרו על אותו קצב.",
+    "כל משתתף ומשתתפת קיבלו חיישן, כדי להוכיח שצעדו את כל המסלול, באורך של כ־1.6 קילומטרים. בסוף הודיעה שופטת גינס, נטליה רמירס, שהשיא נשבר: 1,650 משתתפים ומשתתפות יותר מהשיא הקודם, שנקבע ביפן ב־2025."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/marching-band.svg",
+    "alt": "איור: תוף ורוד, חצוצרה צהובה ודגל כחול, ומעליהם תווים ירוקים",
+    "caption": "איור מקורי: תוף, חצוצרה ודגל של תזמורת צועדת – תמונת המחשה",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "למה לדעתכם ולדעתכן קל יותר לנגן או לשיר יחד כשכולם רואים את מי שמנצח או מנצחת?",
+   "sources": [
+    {
+     "name": "Guinness World Records",
+     "title": "14,000 musicians of all ages gather in Venezuela to take title for largest marching band",
+     "url": "https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band",
+     "date": "2026-12-02"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "תזמורת כלי נשיפה",
+     "url": "https://he.wikipedia.org/wiki/תזמורת_כלי_נשיפה"
+    }
+   ]
+  },
+  {
+   "id": "cape-town-festive-lights",
+   "topic": "events",
+   "date": "2026-11-29",
+   "title": "קייפטאון: 150,000 איש ואישה חגגו יחד את הדלקת האורות של העיר",
+   "body": [
+    "ב־29 בנובמבר בערב הגיעו כ־150,000 איש ואישה, ובהם משפחות רבות, למרכז העיר קייפטאון בדרום אפריקה. זה מספר שיא לאירוע הזה, שמתקיים כבר בפעם ה־57 ופותח את עונת החגים בעיר.",
+    "לפני הדלקת האורות התקיימה הופעה חינמית באוויר הפתוח, עם זמרים וזמרות ולהקות מהמוכרים במדינה. אחר כך עלה ראש העיר לבמה והדליק את האורות בשני רחובות מרכזיים. האורות יידלקו בכל ערב במשך כחודשיים.",
+    "וגם על הסביבה חשבו: לאורך הרחובות נמתחו כ־6,000 מטרים של חבלי תאורה עם נורות לד חסכוניות, והחשמל של האירוע מקוזז בעזרת אנרגיה מחוות רוח."
+   ],
+   "image": {
+    "src": "assets/img/2026-12-06/festive-lights.svg",
+    "alt": "איור: רחוב בלילה עם בניינים, שרשראות של נורות צבעוניות ודמויות קטנות שמביטות בהן",
+    "caption": "איור מקורי: רחוב מואר בשרשראות אורות – תמונת המחשה",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "איזה אירוע ביישוב שלכם מביא הרבה משפחות לחגוג יחד? איך אפשר לחגוג וגם לשמור על הסביבה?",
+   "sources": [
+    {
+     "name": "City of Cape Town",
+     "title": "Switch-On event lights up the festive season with record-breaking crowd",
+     "url": "https://www.capetown.gov.za/media-and-news/switch-on-event-lights-up-the-festive-season-with-record-breaking-crowd/",
+     "date": "2026-11-30"
+    },
+    {
+     "name": "CTNews",
+     "title": "City Reports Record 150,000 Attendance At Cape Town Festive Lights Switch-On",
+     "url": "https://ctnews.co.za/update-city-reports-record-150000-attendance-at-cape-town-festive-lights-switch-on/",
+     "date": "2026-11-30"
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "קייפטאון",
+     "url": "https://he.wikipedia.org/wiki/קייפטאון"
+    }
+   ]
+  },
+  {
+   "id": "lung-in-a-bottle",
+   "topic": "experiments",
+   "date": "2026-12-06",
+   "title": "ריאה בבקבוק: איך האוויר נכנס לריאות ויוצא מהן?",
+   "body": [
+    "בעקבות הנער שקיבל ריאות חדשות בעזרת רובוט: בונים דגם פשוט של ריאה ומגלים איך אנחנו נושמים."
+   ],
+   "materials": [
+    "בקבוק פלסטיק שקוף וקשיח וריק (למשל בקבוק של משקה ספורט)",
+    "שני בלונים",
+    "מספריים",
+    "סכין חיתוך (רק בעזרת מבוגר או מבוגרת)",
+    "סרגל"
+   ],
+   "steps": [
+    "מבוגר או מבוגרת חותכים את תחתית הבקבוק.",
+    "מכניסים בלון אחד לתוך הבקבוק, ומקפלים את הצוואר שלו על פתח הבקבוק העליון. הבלון הזה הוא ״הריאה״.",
+    "קושרים קשר בצוואר של הבלון השני, וגוזרים בצד השני בערך שליש מהבלון.",
+    "מותחים את הבלון הגזור על הפתח הרחב שבתחתית הבקבוק, כך שהקשר באמצע. זאת ״הסרעפת״.",
+    "מושכים בעדינות את הקשר למטה. מה קורה לבלון שבפנים?",
+    "דוחפים את הקשר פנימה. מה קורה עכשיו? חוזרים כמה פעמים, ומנסים למשוך רחוק יותר."
+   ],
+   "why": "כשמושכים את הקשר, המקום בתוך הבקבוק גדל, לחץ האוויר בתוכו יורד, ואוויר מבחוץ נכנס לבלון וממלא אותו. כשדוחפים את הקשר, המקום קטן והאוויר נדחף החוצה. כך זה עובד גם בגוף: הסרעפת היא שריר בצורת כיפה מתחת לריאות. כשהיא יורדת, בית החזה גדל והאוויר נכנס לריאות, ואנחנו שואפים. כשהיא נרגעת, האוויר יוצא, ואנחנו נושפים. הבקבוק הוא כמו בית החזה, שהצלעות מגינות עליו. כשמושכים חזק יותר, נכנס יותר אוויר, בדיוק כמו בנשימה עמוקה.",
+   "safety": "את החיתוך בסכין עושים רק מבוגר או מבוגרת. שולי הבקבוק החתוך יכולים להיות חדים, אפשר לכסות אותם בנייר דבק. מי שרגישים או רגישות ללטקס משתמשים בבלונים בלי לטקס.",
+   "image": {
+    "src": "assets/img/2026-12-06/lung-model.svg",
+    "alt": "איור: בקבוק שקוף ובתוכו בלון ורוד, ובתחתית בלון מתוח עם קשר וחץ שמצביע למטה",
+    "caption": "איור מקורי: דגם ריאה בבקבוק",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "שימו יד על הבטן ונשמו עמוק. מה אתם ואתן מרגישים? איפה בגוף זה דומה לדגם שבניתם או בניתן?",
+   "sources": [
+    {
+     "name": "Science Buddies",
+     "title": "How Do We Breathe?",
+     "url": "https://www.sciencebuddies.org/stem-activities/lung-model",
+     "date": ""
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "סרעפת",
+     "url": "https://he.wikipedia.org/wiki/סרעפת"
+    },
+    {
+     "name": "ויקיפדיה",
+     "title": "ריאה",
+     "url": "https://he.wikipedia.org/wiki/ריאה"
+    }
+   ]
+  },
+  {
+   "id": "salty-water-freeze",
+   "topic": "experiments",
+   "date": "2026-12-06",
+   "title": "אוקיינוס מתחת לקרח: האם מים מלוחים קופאים כמו מים מתוקים?",
+   "body": [
+    "בעקבות החללית שבדרך לירח הקפוא אירופה: בודקים במקפיא מה קורה למים כשמוסיפים להם מלח."
+   ],
+   "materials": [
+    "שתי קופסאות שוות בגודלן עם מכסים",
+    "כוס מדידה",
+    "כפית וחצי מלח",
+    "צבע מאכל כחול וירוק",
+    "מדחום (לא חובה)",
+    "מקפיא"
+   ],
+   "steps": [
+    "מוזגים כוס מים לכל קופסה.",
+    "מוסיפים טיפה או שתיים של צבע כחול לקופסה אחת, וצבע ירוק לשנייה.",
+    "מוסיפים כפית וחצי מלח לקופסה הירוקה בלבד.",
+    "סוגרים את המכסים ומנערים כדי לערבב.",
+    "מכניסים את שתי הקופסאות למקפיא לשעתיים.",
+    "מוציאים, פותחים ומשווים: איך נראה הקרח בכל קופסה? אם יש מדחום, מודדים את הטמפרטורה בשתיהן."
+   ],
+   "why": "מים מתוקים קופאים ב־0 מעלות. המלח מפריע לגבישי הקרח להיווצר, ולכן מים מלוחים צריכים קור חזק יותר כדי לקפוא: המים בקופסה הירוקה מלוחים בערך כמו מי ים, והם נשארים נוזליים עד בערך 2 מעלות מתחת לאפס. בקופסה המלוחה הקרח יוצא רך ו״בוצי״, ובקופסה המתוקה הוא שקוף וקשה. שימו לב שבשתי הקופסאות הקרח נוצר למעלה: קרח קל יותר ממים, ולכן הוא צף. בזכות זה באגמים ובאוקיינוסים קרים נוצרת שכבת קרח למעלה, ומתחתיה המים נשארים נוזליים. גם באירופה, הירח של צדק, יש שכבת קרח ומתחתיה אוקיינוס.",
+   "safety": "לא טועמים את המים הצבועים. מנגבים מיד מים שנשפכו ליד המקפיא, כדי לא להחליק. בעזרת מבוגר או מבוגרת.",
+   "image": {
+    "src": "assets/img/2026-12-06/salty-ice.svg",
+    "alt": "איור: מקפיא פתוח ובו שתי כוסות, כחולה עם שכבת קרח למעלה וירוקה עם גרגרי מלח",
+    "caption": "איור מקורי: מים מתוקים ומים מלוחים במקפיא",
+    "credit": "איור מקורי של Kita",
+    "license": "מותר לשימוש חינוכי",
+    "license_url": "",
+    "source_url": ""
+   },
+   "video": null,
+   "think": "למה לדעתכם ולדעתכן מפזרים מלח על כבישים במדינות קרות בחורף?",
+   "sources": [
+    {
+     "name": "NASA Earth Observatory Kids",
+     "title": "Making and Melting Ice at Earth’s Poles",
+     "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/eokids/wp-content/uploads/sites/6/2020/03/25_Sea-Ice_508.pdf",
+     "date": ""
+    }
+   ],
+   "more": [
+    {
+     "name": "ויקיפדיה",
+     "title": "נקודת קיפאון",
+     "url": "https://he.wikipedia.org/wiki/נקודת_קיפאון"
+    },
+    {
+     "name": "ויקיפדיה",
+     "title": "אירופה (ירח)",
+     "url": "https://he.wikipedia.org/wiki/אירופה_(ירח)"
+    }
+   ]
+  }
+ ]
+}
