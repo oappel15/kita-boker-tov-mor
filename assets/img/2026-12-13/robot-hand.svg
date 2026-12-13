@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f4fbe9"/>
+<circle cx="120" cy="90" r="55" fill="#e5f4cb"/><circle cx="700" cy="420" r="70" fill="#fff0b5"/>
+<!-- cardboard hand -->
+<path d="M300 460 v-150 l-60 -90 q-12 -22 8 -32 q18 -8 32 10 l40 50 v-160 q0 -22 22 -22 q22 0 22 22 v130 v-160 q0 -22 22 -22 q22 0 22 22 v160 v-140 q0 -22 22 -22 q22 0 22 22 v150 v-110 q0 -22 22 -22 q22 0 22 22 v190 q0 80 -60 120 v52z" fill="#e8c9a0" stroke="#8a6a44" stroke-width="7" stroke-linejoin="round"/>
+<!-- straws -->
+<g fill="#ffb8c8" stroke="#a63a5a" stroke-width="3">
+<rect x="350" y="120" width="12" height="40" rx="4"/><rect x="350" y="175" width="12" height="40" rx="4"/><rect x="350" y="250" width="12" height="40" rx="4"/>
+<rect x="394" y="90" width="12" height="40" rx="4"/><rect x="394" y="145" width="12" height="40" rx="4"/><rect x="394" y="250" width="12" height="40" rx="4"/>
+<rect x="438" y="110" width="12" height="40" rx="4"/><rect x="438" y="165" width="12" height="40" rx="4"/><rect x="438" y="250" width="12" height="40" rx="4"/>
+<rect x="482" y="150" width="12" height="40" rx="4"/><rect x="482" y="200" width="12" height="40" rx="4"/><rect x="482" y="255" width="12" height="40" rx="4"/>
+</g>
+<!-- strings -->
+<g fill="none" stroke="#5b45a8" stroke-width="3">
+<path d="M356 118 V300 q0 120 -40 170"/><path d="M400 88 V300 q0 120 -30 170"/><path d="M444 108 V300 q0 120 -20 170"/><path d="M488 148 V300 q0 120 -10 170"/>
+</g>
+<g fill="#c9b8ff" stroke="#5b45a8" stroke-width="3"><circle cx="356" cy="112" r="8"/><circle cx="400" cy="82" r="8"/><circle cx="444" cy="102" r="8"/><circle cx="488" cy="142" r="8"/></g>
+<!-- fold lines -->
+<g stroke="#8a6a44" stroke-width="3" stroke-dasharray="6 6"><path d="M335 167 h44 M379 137 h44 M423 157 h44 M467 197 h44"/></g>
+</svg>

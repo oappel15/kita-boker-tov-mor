@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff4f6"/>
+<circle cx="680" cy="90" r="60" fill="#ffe1ea"/><circle cx="110" cy="420" r="80" fill="#e9e3ff"/>
+<!-- table -->
+<rect x="60" y="390" width="680" height="24" rx="12" fill="#f3d9c4" stroke="#a5795a" stroke-width="5"/>
+<!-- head with brain signal -->
+<g transform="translate(200 250)">
+<circle cx="0" cy="-40" r="70" fill="#ffe3cf" stroke="#a5795a" stroke-width="6"/>
+<path d="M-55 -80 q55 -55 110 0" fill="#7b5a43"/>
+<circle cx="-22" cy="-40" r="7" fill="#5a4334"/><circle cx="22" cy="-40" r="7" fill="#5a4334"/>
+<path d="M-18 -10 q18 16 36 0" fill="none" stroke="#a63a5a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="35" cy="-95" r="13" fill="#c9b8ff" stroke="#5b45a8" stroke-width="4"/>
+<path d="M-70 30 q70 50 140 0 v110 h-140z" fill="#bfe3ff" stroke="#3a6ea6" stroke-width="6"/>
+</g>
+<!-- signal waves -->
+<g fill="none" stroke="#5b45a8" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 12">
+<path d="M255 145 q60 -40 120 0"/><path d="M262 120 q75 -55 150 0"/>
+</g>
+<!-- robot arm -->
+<g stroke="#3b4a66" stroke-width="6" stroke-linejoin="round">
+<rect x="560" y="350" width="110" height="40" rx="10" fill="#d5ebff"/>
+<rect x="595" y="230" width="40" height="125" rx="16" fill="#e2e8f2" transform="rotate(-10 615 350)"/>
+<circle cx="600" cy="235" r="22" fill="#c9b8ff"/>
+<rect x="455" y="215" width="150" height="38" rx="16" fill="#e2e8f2" transform="rotate(12 600 235)"/>
+<circle cx="458" cy="205" r="18" fill="#c9b8ff"/>
+<path d="M445 195 l-35 -20 M445 220 l-38 12" fill="none" stroke-linecap="round"/>
+</g>
+<!-- bowl and spoon -->
+<path d="M330 350 h140 q-10 40 -70 40 q-60 0 -70 -40z" fill="#ffd8a8" stroke="#9a4f12" stroke-width="5"/>
+<path d="M405 180 l-35 130" stroke="#9a4f12" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="368" cy="318" rx="14" ry="9" fill="#ffd8a8" stroke="#9a4f12" stroke-width="4"/>
+</svg>

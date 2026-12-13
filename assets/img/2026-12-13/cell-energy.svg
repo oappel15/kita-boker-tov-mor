@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f2fbf6"/>
+<ellipse cx="400" cy="250" rx="330" ry="200" fill="#ffe8ef" stroke="#a63a5a" stroke-width="7"/>
+<circle cx="250" cy="210" r="60" fill="#e6deff" stroke="#5b45a8" stroke-width="6"/>
+<circle cx="262" cy="200" r="20" fill="#c9b8ff"/>
+<!-- mitochondria factory -->
+<g transform="translate(470 260)">
+<ellipse cx="0" cy="0" rx="150" ry="80" fill="#ffe2c6" stroke="#9a4f12" stroke-width="6"/>
+<path d="M-120 0 q20 -50 40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#9a4f12" stroke-width="5"/>
+<!-- brake released -->
+<g transform="translate(-40 -110)"><rect x="-38" y="-22" width="76" height="44" rx="12" fill="#d3f3e6" stroke="#21795a" stroke-width="5"/><path d="M-14 0 l10 10 l20 -20" fill="none" stroke="#21795a" stroke-width="6" stroke-linecap="round"/></g>
+</g>
+<!-- food in, energy out -->
+<g transform="translate(140 360)"><circle r="22" fill="#fff0b5" stroke="#8a6400" stroke-width="4"/><circle cx="30" cy="10" r="16" fill="#ffd8a8" stroke="#9a4f12" stroke-width="4"/></g>
+<path d="M200 365 q90 10 140 -40" fill="none" stroke="#8a6400" stroke-width="5" stroke-dasharray="10 10" marker-end="url(#a)"/>
+<g fill="#ffd400" stroke="#8a6400" stroke-width="4" stroke-linejoin="round">
+<path d="M640 120 l-20 40 h20 l-14 36 l38 -50 h-22 l14 -26z"/>
+<path d="M690 300 l-16 30 h16 l-10 28 l30 -38 h-18 l10 -20z"/>
+<path d="M600 400 l-14 26 h14 l-9 24 l26 -33 h-16 l9 -17z"/>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#8a6400"/></marker></defs>
+</svg>
