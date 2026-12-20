@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff1f5"/>
+<circle cx="700" cy="90" r="55" fill="#ffe0ea"/><circle cx="90" cy="420" r="60" fill="#e6deff"/>
+<!-- person -->
+<circle cx="170" cy="190" r="60" fill="#ffdcc2" stroke="#9a6a45" stroke-width="5"/>
+<circle cx="192" cy="185" r="6" fill="#3b2a20"/><path d="M180 215 q14 12 28 0" fill="none" stroke="#3b2a20" stroke-width="4" stroke-linecap="round"/>
+<path d="M112 180 q10 -60 60 -58 q50 2 56 50 q-30 -20 -60 -14 q-30 4 -56 22z" fill="#6b4a35"/>
+<!-- implant dot -->
+<circle cx="150" cy="140" r="9" fill="#c9b8ff" stroke="#5b45a8" stroke-width="3"/>
+<!-- thought waves -->
+<g fill="none" stroke="#5b45a8" stroke-width="5" stroke-linecap="round"><path d="M240 120 q20 -20 40 0"/><path d="M255 95 q35 -32 70 0"/><path d="M270 70 q50 -45 100 0"/></g>
+<!-- wheelchair hint -->
+<path d="M110 260 h90 v110 h-90z" fill="#d5ebff" stroke="#24609e" stroke-width="5"/>
+<circle cx="150" cy="400" r="55" fill="none" stroke="#24609e" stroke-width="8"/>
+<!-- screen -->
+<rect x="380" y="110" width="340" height="250" rx="18" fill="#ffffff" stroke="#3b4a66" stroke-width="7"/>
+<rect x="510" y="360" width="80" height="30" fill="#3b4a66"/><rect x="470" y="390" width="160" height="16" rx="6" fill="#3b4a66"/>
+<!-- 3D latch drawing -->
+<g stroke="#1f7069" stroke-width="5" fill="#d6f1ee" stroke-linejoin="round">
+<path d="M470 200 l70 -40 l70 40 l-70 40z"/><path d="M470 200 v90 l70 40 v-90z"/><path d="M610 200 v90 l-70 40 v-90z"/>
+</g>
+<rect x="525" y="225" width="30" height="40" rx="6" fill="#ffb8c8" stroke="#a63a5a" stroke-width="4"/>
+<!-- cursor -->
+<path d="M640 290 l0 40 l12 -10 l8 18 l10 -5 l-8 -17 l16 0z" fill="#5b45a8"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#eaf4ff"/>
+<circle cx="110" cy="90" r="45" fill="#fff0b5"/><circle cx="700" cy="80" r="30" fill="#ffffff"/>
+<g fill="#ffffff"><ellipse cx="180" cy="150" rx="60" ry="22"/><ellipse cx="640" cy="170" rx="70" ry="24"/></g>
+<!-- tower -->
+<rect x="250" y="40" width="36" height="420" fill="#d5d9e6" stroke="#3b4a66" stroke-width="5"/>
+<g stroke="#3b4a66" stroke-width="3"><path d="M250 90 L286 130 M286 90 L250 130 M250 170 L286 210 M286 170 L250 210 M250 250 L286 290 M286 250 L250 290 M250 330 L286 370 M286 330 L250 370"/></g>
+<!-- chopsticks -->
+<g fill="#c9b8ff" stroke="#5b45a8" stroke-width="5"><rect x="286" y="205" width="120" height="18" rx="8"/><rect x="286" y="245" width="120" height="18" rx="8"/></g>
+<!-- ship upper stage -->
+<path d="M400 40 q30 30 30 80 v150 h-60 v-150 q0 -50 30 -80z" fill="#f4f6fb" stroke="#3b4a66" stroke-width="6"/>
+<rect x="372" y="150" width="56" height="16" fill="#3b4a66"/>
+<!-- booster -->
+<rect x="370" y="270" width="60" height="180" fill="#e3e7f0" stroke="#3b4a66" stroke-width="6"/>
+<g fill="#ffb8c8" stroke="#a63a5a" stroke-width="3"><path d="M370 400 l-22 40 h22z"/><path d="M430 400 l22 40 h-22z"/></g>
+<rect x="372" y="440" width="56" height="12" fill="#3b4a66"/>
+<!-- pad -->
+<rect x="300" y="452" width="220" height="28" rx="6" fill="#ffe2c6" stroke="#9a4f12" stroke-width="5"/>
+<!-- two catch arrows -->
+<g fill="none" stroke="#21795a" stroke-width="6" stroke-linecap="round"><path d="M560 150 q60 40 30 110"/><path d="M620 390 q-40 30 -90 20"/></g>
+<g fill="#21795a"><path d="M590 268 l-6 -18 l20 6z"/><path d="M522 404 l20 -12 l2 20z"/></g>
+<!-- stars -->
+<g fill="#ffd86b" stroke="#8a6400" stroke-width="2"><path d="M640 300 l6 14 l15 1 l-11 10 l4 15 l-14 -8 l-14 8 l4 -15 l-11 -10 l15 -1z"/><path d="M700 380 l5 11 l12 1 l-9 8 l3 12 l-11 -6 l-11 6 l3 -12 l-9 -8 l12 -1z"/></g>
+</svg>

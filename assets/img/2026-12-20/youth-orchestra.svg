@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fbf0fd"/>
+<circle cx="100" cy="90" r="55" fill="#f4daf9"/><circle cx="710" cy="420" r="60" fill="#fff0b5"/>
+<!-- violin -->
+<g transform="translate(330 250) rotate(-20)">
+<path d="M0 -120 q-55 0 -50 50 q4 30 -20 45 q-30 20 -10 60 q20 40 80 35 q60 5 80 -35 q20 -40 -10 -60 q-24 -15 -20 -45 q5 -50 -50 -50z" fill="#e8a866" stroke="#7a4a1e" stroke-width="6"/>
+<rect x="-8" y="-230" width="16" height="120" fill="#5a3416"/>
+<circle cx="0" cy="-245" r="18" fill="#5a3416"/>
+<g stroke="#3b2a20" stroke-width="2"><path d="M-5 -225 v300"/><path d="M0 -225 v300"/><path d="M5 -225 v300"/></g>
+<path d="M-22 -20 q10 25 0 45 M22 -20 q-10 25 0 45" fill="none" stroke="#3b2a20" stroke-width="5"/>
+<rect x="-14" y="40" width="28" height="40" rx="4" fill="#3b2a20"/>
+</g>
+<!-- bow -->
+<path d="M470 80 L640 420" fill="none" stroke="#7a4a1e" stroke-width="6" stroke-linecap="round"/>
+<!-- notes -->
+<g fill="#8a3a9c">
+<g transform="translate(150 180)"><ellipse rx="18" ry="13" transform="rotate(-20)"/><rect x="13" y="-70" width="6" height="70"/></g>
+<g transform="translate(660 200)"><ellipse rx="18" ry="13" transform="rotate(-20)"/><rect x="13" y="-70" width="6" height="70"/><path d="M19 -70 q30 10 25 40" fill="none" stroke="#8a3a9c" stroke-width="6"/></g>
+<g transform="translate(170 400)"><ellipse rx="16" ry="12" transform="rotate(-20)"/><rect x="12" y="-60" width="5" height="60"/></g>
+</g>
+<!-- heart -->
+<path d="M640 120 q-20 -30 -45 -5 q-15 18 45 60 q60 -42 45 -60 q-25 -25 -45 5z" fill="#ffb8c8" stroke="#a63a5a" stroke-width="5"/>
+</svg>

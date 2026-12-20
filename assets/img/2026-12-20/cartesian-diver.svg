@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f4fbe9"/>
+<circle cx="100" cy="80" r="50" fill="#e5f4cb"/><circle cx="710" cy="430" r="55" fill="#d5ebff"/>
+<!-- bottle left: floating -->
+<g transform="translate(230 0)">
+<path d="M-70 90 h140 v20 q30 10 30 50 v290 q0 25 -25 25 h-150 q-25 0 -25 -25 v-290 q0 -40 30 -50z" fill="#e8f7ff" stroke="#24609e" stroke-width="6" stroke-linejoin="round"/>
+<rect x="-72" y="60" width="144" height="32" rx="6" fill="#c9b8ff" stroke="#5b45a8" stroke-width="5"/>
+<path d="M-94 170 h188 v275 q0 22 -22 22 h-144 q-22 0 -22 -22z" fill="#a9dcfb"/>
+<!-- packet near top -->
+<g transform="translate(0 215)"><rect x="-30" y="-25" width="60" height="50" rx="8" fill="#ff8a8a" stroke="#a63a5a" stroke-width="4"/><circle cx="12" cy="-8" r="10" fill="#ffffff" opacity="0.9"/></g>
+</g>
+<!-- arrow -->
+<path d="M360 260 h80" stroke="#21795a" stroke-width="8" stroke-linecap="round"/><path d="M440 260 l-20 -14 v28z" fill="#21795a"/>
+<!-- bottle right: squeezed, sunk -->
+<g transform="translate(570 0)">
+<path d="M-70 90 h140 v20 q30 10 30 50 v290 q0 25 -25 25 h-150 q-25 0 -25 -25 v-290 q0 -40 30 -50z" fill="#e8f7ff" stroke="#24609e" stroke-width="6" stroke-linejoin="round"/>
+<rect x="-72" y="60" width="144" height="32" rx="6" fill="#c9b8ff" stroke="#5b45a8" stroke-width="5"/>
+<path d="M-94 170 h188 v275 q0 22 -22 22 h-144 q-22 0 -22 -22z" fill="#a9dcfb"/>
+<g transform="translate(0 420)"><rect x="-30" y="-25" width="60" height="50" rx="8" fill="#ff8a8a" stroke="#a63a5a" stroke-width="4"/><circle cx="12" cy="-8" r="5" fill="#ffffff" opacity="0.9"/></g>
+<!-- squeeze hands arrows -->
+<g fill="#9a4f12"><path d="M-150 300 h40 l-6 -12 l22 18 l-22 18 l6 -12 h-40z"/><path d="M150 300 h-40 l6 -12 l-22 18 l22 18 l-6 -12 h40z"/></g>
+</g>
+</svg>

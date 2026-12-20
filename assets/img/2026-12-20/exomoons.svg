@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#efe9ff"/>
+<g fill="#ffffff"><circle cx="60" cy="60" r="4"/><circle cx="740" cy="90" r="5"/><circle cx="700" cy="420" r="4"/><circle cx="90" cy="430" r="5"/><circle cx="400" cy="40" r="3"/><circle cx="200" cy="300" r="3"/><circle cx="620" cy="250" r="3"/></g>
+<!-- nebula clouds -->
+<g opacity="0.6"><ellipse cx="250" cy="180" rx="180" ry="110" fill="#ffd6ec"/><ellipse cx="560" cy="330" rx="190" ry="110" fill="#cfe8ff"/></g>
+<!-- orbits -->
+<g fill="none" stroke="#8a7bc8" stroke-width="3" stroke-dasharray="8 8"><ellipse cx="400" cy="250" rx="170" ry="70"/><ellipse cx="400" cy="250" rx="230" ry="100"/><ellipse cx="400" cy="250" rx="290" ry="130"/></g>
+<!-- planet -->
+<circle cx="400" cy="250" r="80" fill="#ffc98a" stroke="#9a4f12" stroke-width="6"/>
+<path d="M330 230 q70 -20 140 0 M325 260 q75 25 150 0 M345 295 q55 18 110 0" fill="none" stroke="#e89a55" stroke-width="7" stroke-linecap="round"/>
+<!-- moons -->
+<circle cx="570" cy="250" r="22" fill="#d6f1ee" stroke="#1f7069" stroke-width="5"/>
+<circle cx="200" cy="190" r="26" fill="#ffddea" stroke="#a63a5a" stroke-width="5"/>
+<circle cx="470" cy="372" r="20" fill="#fff0b5" stroke="#8a6400" stroke-width="5"/>
+</svg>

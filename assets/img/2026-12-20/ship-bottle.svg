@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#eefaf8"/>
+<circle cx="110" cy="90" r="50" fill="#d6f1ee"/><circle cx="700" cy="420" r="60" fill="#fff0b5"/>
+<!-- ring -->
+<g transform="translate(400 290)">
+<ellipse rx="230" ry="150" fill="none" stroke="#f2c94c" stroke-width="34"/>
+<ellipse rx="230" ry="150" fill="none" stroke="#c99b1e" stroke-width="4"/>
+</g>
+<!-- bottle lying -->
+<g transform="translate(400 290)">
+<path d="M-150 -50 h230 q40 0 40 20 v10 h40 v40 h-40 v10 q0 20 -40 20 h-230 q-20 0 -20 -20 v-60 q0 -20 20 -20z" fill="#e8f7ff" stroke="#24609e" stroke-width="6" stroke-linejoin="round"/>
+<rect x="160" y="-20" width="18" height="40" fill="#c9a36a" stroke="#7a5a2e" stroke-width="4"/>
+<!-- sea -->
+<path d="M-140 30 q40 -10 80 0 t80 0 t80 0 t60 0 v18 q0 12 -14 12 h-192 q-14 0 -14 -12z" fill="#8fc6f0"/>
+<!-- ship -->
+<path d="M-90 20 h110 l-15 22 h-80z" fill="#a86b3c" stroke="#5a3416" stroke-width="4"/>
+<g stroke="#5a3416" stroke-width="3"><path d="M-60 20 v-55 M-25 20 v-65 M10 20 v-50"/></g>
+<g fill="#ffffff" stroke="#5a3416" stroke-width="3"><path d="M-58 -32 l-26 40 h26z"/><path d="M-23 -42 l-28 48 h28z"/><path d="M12 -27 l-24 36 h24z"/></g>
+<!-- lighthouse -->
+<g transform="translate(70 0)"><path d="M-8 20 l4 -40 h10 l4 40z" fill="#ffffff" stroke="#a63a5a" stroke-width="3"/><rect x="-6" y="-26" width="14" height="7" fill="#ff6b6b"/><path d="M-6 -2 h14" stroke="#ff6b6b" stroke-width="5"/></g>
+</g>
+<!-- sparkles -->
+<g fill="#ffd86b" stroke="#8a6400" stroke-width="2"><path d="M150 120 l6 14 l15 1 l-11 10 l4 15 l-14 -8 l-14 8 l4 -15 l-11 -10 l15 -1z"/><path d="M660 140 l5 11 l12 1 l-9 8 l3 12 l-11 -6 l-11 6 l3 -12 l-9 -8 l12 -1z"/></g>
+</svg>

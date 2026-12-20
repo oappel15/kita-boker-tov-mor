@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f4fbe9"/>
+<!-- mountains -->
+<path d="M0 330 L160 120 L280 280 L400 90 L560 300 L680 170 L800 330 V500 H0z" fill="#d5d9e6" stroke="#3b4a66" stroke-width="5" stroke-linejoin="round"/>
+<path d="M360 140 L400 90 L440 140 L420 132 L400 145 L380 130z" fill="#ffffff"/>
+<rect x="0" y="380" width="800" height="120" fill="#cfe9b8"/>
+<!-- shrew body -->
+<ellipse cx="400" cy="370" rx="130" ry="70" fill="#b9a48f" stroke="#5e4a38" stroke-width="6"/>
+<!-- head -->
+<path d="M500 340 q70 -10 120 25 q-20 30 -70 30 q-40 0 -60 -20z" fill="#b9a48f" stroke="#5e4a38" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="622" cy="366" r="8" fill="#3b2a20"/>
+<circle cx="530" cy="335" r="7" fill="#2b2b2b"/><circle cx="532" cy="333" r="2" fill="#ffffff"/>
+<!-- ears -->
+<circle cx="505" cy="315" r="16" fill="#e7cfc0" stroke="#5e4a38" stroke-width="4"/>
+<!-- tail -->
+<path d="M275 380 q-70 20 -110 -20" fill="none" stroke="#8a7560" stroke-width="7" stroke-linecap="round"/>
+<!-- legs -->
+<g stroke="#5e4a38" stroke-width="6" stroke-linecap="round"><path d="M350 430 v20"/><path d="M450 432 v18"/></g>
+<!-- coin for scale -->
+<circle cx="690" cy="420" r="38" fill="#e3e7f0" stroke="#6b7280" stroke-width="5"/>
+<circle cx="690" cy="420" r="28" fill="none" stroke="#9aa1ad" stroke-width="3"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#fff6ec"/>
+<circle cx="650" cy="110" r="60" fill="#ffd86b" stroke="#e0a800" stroke-width="5"/>
+<g stroke="#e0a800" stroke-width="6" stroke-linecap="round"><path d="M650 25 v-15 M650 210 v-15 M565 110 h-15 M750 110 h-15 M590 50 l-10 -10 M710 170 l10 10 M710 50 l10 -10 M590 170 l-10 10"/></g>
+<rect x="0" y="400" width="800" height="100" fill="#cfe9b8"/>
+<!-- solar panels -->
+<g stroke="#24609e" stroke-width="5" stroke-linejoin="round">
+<g transform="translate(80 260)"><path d="M0 120 l30 -100 h220 l-20 100z" fill="#5a8fd6"/><path d="M75 20 l-10 100 M160 20 l-14 100 M8 70 h232 M20 30 h226" stroke="#d5ebff" stroke-width="3"/><path d="M120 120 v60 M200 120 v60" stroke="#3b4a66"/></g>
+<g transform="translate(380 260)"><path d="M0 120 l30 -100 h220 l-20 100z" fill="#5a8fd6"/><path d="M75 20 l-10 100 M160 20 l-14 100 M8 70 h232 M20 30 h226" stroke="#d5ebff" stroke-width="3"/><path d="M120 120 v60 M200 120 v60" stroke="#3b4a66"/></g>
+</g>
+<!-- wind turbine -->
+<g transform="translate(330 120)"><path d="M-6 0 h12 l8 280 h-28z" fill="#f4f6fb" stroke="#3b4a66" stroke-width="4"/><circle r="10" fill="#3b4a66"/><g fill="#ffffff" stroke="#3b4a66" stroke-width="4"><path d="M0 0 q-10 -70 0 -100 q12 30 0 100z"/><path d="M0 0 q60 35 85 55 q-35 0 -85 -55z"/><path d="M0 0 q-50 35 -85 45 q25 -25 85 -45z"/></g></g>
+</svg>

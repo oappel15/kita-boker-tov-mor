@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#eaf4ff"/>
+<circle cx="690" cy="90" r="50" fill="#fff0b5"/><circle cx="100" cy="420" r="55" fill="#e6deff"/>
+<!-- spin arcs -->
+<g fill="none" stroke="#8a7bc8" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round"><path d="M250 150 q150 -70 300 0"/><path d="M540 130 l14 18 l-22 6"/></g>
+<!-- rotor blades -->
+<g stroke="#5b45a8" stroke-width="5" stroke-linejoin="round">
+<path d="M400 190 L250 130 L300 90 L410 175z" fill="#e6deff"/>
+<path d="M400 190 L550 130 L500 90 L390 175z" fill="#f4daf9"/>
+</g>
+<!-- body -->
+<rect x="375" y="185" width="50" height="190" fill="#fff7d6" stroke="#8a6400" stroke-width="5"/>
+<path d="M375 375 h50 v30 h-50z" fill="#ffe2c6" stroke="#9a4f12" stroke-width="5"/>
+<!-- paper clip -->
+<path d="M392 395 v30 q0 14 14 14 q14 0 14 -14 v-24 q0 -8 -7 -8 q-7 0 -7 8 v22" fill="none" stroke="#6b7280" stroke-width="5"/>
+<!-- falling arrow -->
+<path d="M400 455 v25" stroke="#21795a" stroke-width="6" stroke-linecap="round"/><path d="M400 490 l-12 -18 h24z" fill="#21795a"/>
+<!-- flat paper falling fast -->
+<g transform="translate(650 300) rotate(15)"><rect x="-60" y="-15" width="120" height="30" fill="#ffffff" stroke="#3b4a66" stroke-width="4"/></g>
+<path d="M650 345 v60" stroke="#a63a5a" stroke-width="6" stroke-linecap="round"/><path d="M650 420 l-12 -18 h24z" fill="#a63a5a"/>
+</svg>
