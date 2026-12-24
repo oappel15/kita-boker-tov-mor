@@ -209,27 +209,35 @@ def build():
         print("❌ validation failed:"); [print("  -", x) for x in errs]; sys.exit(1)
     print(f"✓ valid: {len(eds)} editions, {sum(len(x['items']) for x in eds)} items")
     if "--check" in sys.argv: return
+    # A topic appears in the nav, on the about page and as its own topic page only once it has at least one item
+    # (new topics such as "women" stay hidden until the first edition that uses them).
+    used = {it["topic"] for ed in eds for it in ed["items"]}
+    shown = [t for t in topics if t["key"] in used]
     latest = eds[0]["date"]; F = footer(latest); out = []
     # home = newest edition
     write("index.html", head(f"{SITE_NAME} · ידיעות טובות מכל העולם", "אתר ידיעות אופטימיות לילדים, לילדות ולכל המשפחה: חלל, מדע, חינוך, רפואה, ספורט, כלכלה, מוסיקה, אירועים מיוחדים וניסויים.")
-          + nav(topics, "home") + masthead("כל שבוע: ידיעות טובות ומעודדות מכל העולם, וגם ניסויים לבית ולכיתה") + '<main id="main">' + edition_body(eds[0], topics, tmap, eds) + "</main>" + F); out.append("index.html")
+          + nav(shown, "home") + masthead("כל שבוע: ידיעות טובות ומעודדות מכל העולם, וגם ניסויים לבית ולכיתה") + '<main id="main">' + edition_body(eds[0], topics, tmap, eds) + "</main>" + F); out.append("index.html")
     for ed in eds:
         n = f"edition-{ed['date']}.html"
-        write(n, head(f"מהדורה {ed['number']} · {heb_date(ed['date'])} · {SITE_NAME}", ed["intro"][:150]) + nav(topics, "") + masthead(f"מהדורה {ed['number']} · {heb_date(ed['date'])}")
+        write(n, head(f"מהדורה {ed['number']} · {heb_date(ed['date'])} · {SITE_NAME}", ed["intro"][:150]) + nav(shown, "") + masthead(f"מהדורה {ed['number']} · {heb_date(ed['date'])}")
               + '<main id="main">' + edition_body(ed, topics, tmap, eds) + "</main>" + F); out.append(n)
     for t in topics:
+        if t["key"] not in used:
+            stale = os.path.join(ROOT, f"topic-{t['key']}.html")
+            if os.path.exists(stale): os.remove(stale)
+            continue
         rows = [(ed, it) for ed in eds for it in ed["items"] if it["topic"] == t["key"]]
         rows.sort(key=lambda r: (r[0]["date"], r[1]["date"]), reverse=True)
         body = "".join(article(it, ed, tmap, True) for ed, it in rows) or '<p class="empty">עוד אין כאן ידיעות. בקרוב!</p>'
         n = f"topic-{t['key']}.html"
-        write(n, head(f"בוקר טוב {t['name']} · {SITE_NAME}", f"כל הידיעות הטובות בנושא {t['name']}, מהחדשה לישנה.") + nav(topics, t["key"]) + masthead(f"{t['emoji']} בוקר טוב {t['name']}")
+        write(n, head(f"בוקר טוב {t['name']} · {SITE_NAME}", f"כל הידיעות הטובות בנושא {t['name']}, מהחדשה לישנה.") + nav(shown, t["key"]) + masthead(f"{t['emoji']} בוקר טוב {t['name']}")
               + f'<main id="main" class="topicpage" style="--tc:{t["color"]};--ti:{t["ink"]}"><div class="edhead"><h2 class="edtitle">{t["emoji"]} בוקר טוב {e(t["name"])}</h2><p class="intro">כל הידיעות בנושא {e(t["name"])} מכל המהדורות, מהחדשה לישנה ({len(rows)}).</p></div><div class="grid">{body}</div></main>' + F); out.append(n)
     # archive
     blocks = []
     for ed in eds:
         lis = "".join(f'<li data-q="{e((it["title"] + " " + tmap[it["topic"]]["name"]).lower())}"><span class="mini" style="--tc:{tmap[it["topic"]]["color"]}">{tmap[it["topic"]]["emoji"]} {e(tmap[it["topic"]]["name"])}</span> <a href="edition-{ed["date"]}.html#{ed["date"]}-{it["id"]}">{e(it["title"])}</a></li>' for it in ed["items"])
         blocks.append(f'<section class="arch"><h2><a href="edition-{ed["date"]}.html">מהדורה {e(ed["number"])} · {e(heb_date(ed["date"], True))}</a></h2><p>{e(ed["title"])}</p><ul>{lis}</ul></section>')
-    write("archive.html", head(f"ארכיון · {SITE_NAME}", "כל המהדורות וכל הידיעות של בוקר טוב עולמי.") + nav(topics, "archive") + masthead("🗂️ הארכיון: שום ידיעה לא נמחקת")
+    write("archive.html", head(f"ארכיון · {SITE_NAME}", "כל המהדורות וכל הידיעות של בוקר טוב עולמי.") + nav(shown, "archive") + masthead("🗂️ הארכיון: שום ידיעה לא נמחקת")
           + f'<main id="main"><div class="edhead"><h2 class="edtitle">כל המהדורות</h2><p class="intro">{len(eds)} מהדורות, {sum(len(x["items"]) for x in eds)} ידיעות וניסויים. אפשר לחפש לפי מילה או נושא.</p>'
           + '<p class="searchrow"><label for="q">🔎 חיפוש בארכיון</label> <input id="q" type="search" placeholder="למשל: ירח, שיא, תזמורת"></p><p id="q-none" class="empty" hidden>לא מצאנו. נסו מילה אחרת.</p></div>'
           + "".join(blocks) + "</main>" + F); out.append("archive.html")
@@ -238,8 +246,8 @@ def build():
     for ed in eds:
         for it in ed["items"]:
             creds.append(f'<li><a href="edition-{ed["date"]}.html#{ed["date"]}-{it["id"]}">{e(it["title"])}</a>: {img_credit(it["image"])}</li>')
-    chips = "".join(f'<a class="chip" style="--tc:{t["color"]};--ti:{t["ink"]}" href="topic-{t["key"]}.html">{t["emoji"]} בוקר טוב {e(t["name"])}</a>' for t in topics)
-    write("about.html", head(f"על האתר · {SITE_NAME}", "על בוקר טוב עולמי, איך משתמשים בו בכיתה, וקרדיטים.") + nav(topics, "about") + masthead("💛 על האתר")
+    chips = "".join(f'<a class="chip" style="--tc:{t["color"]};--ti:{t["ink"]}" href="topic-{t["key"]}.html">{t["emoji"]} בוקר טוב {e(t["name"])}</a>' for t in shown)
+    write("about.html", head(f"על האתר · {SITE_NAME}", "על בוקר טוב עולמי, איך משתמשים בו בכיתה, וקרדיטים.") + nav(shown, "about") + masthead("💛 על האתר")
           + f"""<main id="main" class="prose"><section class="card"><h2>מה זה ״בוקר טוב עולמי״?</h2><p class="tts-src" id="about-1">אתר של ידיעות טובות, מעניינות ומעודדות מכל העולם, לילדים וילדות מכיתה ד׳ ועד מבוגרים ומבוגרות. כל ידיעה קצרה (עד 150 מילים), נכתבת במילים שלנו על סמך מקורות אמינים, ומלווה בתמונה, ולפעמים גם בסרטון. בתחתית כל ידיעה יש קרדיט למקורות וקישורים להעמקה.</p>
 <p class="tts-src" id="about-2">האתר מתעדכן פעם בשבוע במהדורה חדשה. שום ידיעה לא נמחקת: כל המהדורות נשמרות בארכיון ובעמודי הנושאים, וכך נבנה לאט לאט מאגר של ידיעות טובות.</p>
 <div class="tts"><button type="button" class="btn sm" data-tts="#about-1, #about-2">🔊 הקראה</button><button type="button" class="btn sm ghost" data-tts-stop>⏹ עצירה</button><span class="tts-note" aria-live="polite"></span></div>
@@ -253,7 +261,7 @@ def build():
 <section class="card"><h2>📷 קרדיטים לתמונות</h2><p>אנחנו משתמשים רק בתמונות חופשיות לשימוש (נחלת הכלל, Creative Commons, תמונות של סוכנויות חלל ומוסדות ציבוריים) או באיורים מקוריים. לכל תמונה מצוינים היוצר או היוצרת, הרישיון והמקור.</p><ul class="small">{"".join(creds)}</ul></section>
 <section class="card"><h2>🙏 תודות</h2><p>{FOOTER_CREDIT}. הבנייה והעדכון השבועי: צוות Kita. סרטונים מקושרים ליוטיוב ושייכים לערוצים שמצוינים לידם.</p></section></main>""" + F); out.append("about.html")
     # 404
-    write("404.html", head(f"לא נמצא · {SITE_NAME}", "העמוד לא נמצא") + nav(topics, "") + masthead("אופס! העמוד לא נמצא") + '<main id="main" class="prose"><section class="card"><p>אולי הקישור השתנה. אפשר לחזור ל<a href="index.html">מהדורה החדשה</a> או ל<a href="archive.html">ארכיון</a>.</p></section></main>' + F)
+    write("404.html", head(f"לא נמצא · {SITE_NAME}", "העמוד לא נמצא") + nav(shown, "") + masthead("אופס! העמוד לא נמצא") + '<main id="main" class="prose"><section class="card"><p>אולי הקישור השתנה. אפשר לחזור ל<a href="index.html">מהדורה החדשה</a> או ל<a href="archive.html">ארכיון</a>.</p></section></main>' + F)
     print("✓ built:", len(out) + 1, "pages")
 
 if __name__ == "__main__":
